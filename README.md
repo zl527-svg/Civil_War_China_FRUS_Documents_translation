@@ -8,6 +8,8 @@
 
 | 文件 | 日期 | 内容 | 关键词 / Keywords |
 | --- | --- | --- | --- |
+| [1945v07 / d275](frus1945v07/d275.md) | 1945-06-06 | 谢伟思当面问中共领导人:内战会不会使土地政策变激进;对方一致否认 | 土地改革, 没收地主土地, 谢伟思, 延安, 温和政策 / Service, Yenan, land policy, confiscation, moderate policy, Jacquerie |
+| [1945v07 / d297](frus1945v07/d297.md) | 1945-07-16 | 国务院评在江西亲历苏区的传教士 Johnson 的警告:真诚、值得研究,但部分看法偏激 | 传教士, 江西苏区, 亲共宣传, 庄莱德 / William R. Johnson, missionary, Kiangsi, propaganda, Drumright |
 | [1946v10 / d430](frus1946v10/d430.md) | 1946-08-23 | 国务院拒发1.3亿发步枪弹的出口许可证 | 武器禁运, 出口许可证, 中正式步枪弹 / arms embargo, export license, 7.92 mm, 130 million rounds |
 | [1946v10 / d437](frus1946v10/d437.md) | 1946-09-16 | 战后对华军事租借援助6.252亿美元的分类明细 | 租借援助, 分类金额 / post V-J Day military lend-lease, breakdown |
 | [1947v07 / d638](frus1947v07/d638.md) | 1947-04-03 | 国军兵工厂计划月产量与仓库库存:枪弹1,100万发,可支持三至四个月攻势 | 兵工厂, 月产量, 迫击炮弹, 中正式步枪 / arsenals, monthly production, ordnance stocks |

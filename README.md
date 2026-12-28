@@ -10,15 +10,21 @@
 | --- | --- | --- | --- |
 | [1946v10 / d430](frus1946v10/d430.md) | 1946-08-23 | 国务院拒发1.3亿发步枪弹的出口许可证 | 武器禁运, 出口许可证, 中正式步枪弹 / arms embargo, export license, 7.92 mm, 130 million rounds |
 | [1946v10 / d437](frus1946v10/d437.md) | 1946-09-16 | 战后对华军事租借援助6.252亿美元的分类明细 | 租借援助, 分类金额 / post V-J Day military lend-lease, breakdown |
+| [1947v07 / d638](frus1947v07/d638.md) | 1947-04-03 | 国军兵工厂计划月产量与仓库库存:枪弹1,100万发,可支持三至四个月攻势 | 兵工厂, 月产量, 迫击炮弹, 中正式步枪 / arsenals, monthly production, ordnance stocks |
 | [1947v07 / d647](frus1947v07/d647.md) | 1947-04-22 | 国军美式弹药库存评估:相当于25至123天补给量 | 弹药短缺, 美械部队, 俞大维 / ammunition stocks, days of supply, Timberman |
 | [1947v07 / d654](frus1947v07/d654.md) | 1947-05-26 | 马歇尔指示取消对华军火出口许可证禁令 | 解除禁运, 八又三分之一大队 / embargo lifted, 8⅓ Air Group Program |
 | [1947v07 / d662](frus1947v07/d662.md) | 1947-06-11 | 解禁的具体范围,战斗机和爆炸物仍禁止 | 解除禁运, 战斗机 / combat planes, explosives, Gimo ammunition |
+| [1947v07 / d671](frus1947v07/d671.md) | 1947-07-07 | 卢卡斯评估:39个美械师因缺乏持续训练等丧失战斗力,请求训练用弹药(节录) | 39个师, 训练弹药, 陆军顾问团, 卢卡斯 / Army Advisory Group, Lucas, lack of continued training |
 | [1947v07 / d705](frus1947v07/d705.md) | 1947-11-01 | 39个师计划的终止与抵充,每师3,000吨"适量装备" | 39个师, 阿尔法, 美械师 / 39 Division Program, Reoccupation Program, moderate amount of equipment |
 | [1947v07 / d740](frus1947v07/d740.md) | 1947-12-31 | 180万美元汽车零备件合同:已付款,美方无法交货 | 汽车配件, 卡车 / automotive spare parts contract, OFLC, $1,800,000 |
 | [1947v07 / d856](frus1947v07/d856.md) | 1947-02-06 | 宋子文通报经济财政急剧恶化,请求1.5亿美元信贷 | 通货膨胀, 黄金, 外汇, 财政赤字 / inflation, gold sales, foreign exchange, T. V. Soong |
+| [1948v07 / d116](frus1948v07/d116.md) | 1948-03-17 | 国军没有预备队,新兵几乎未经训练;政府仍有人力物力但未能组织 | 补充兵, 训练, 预备队, 四平, 洛阳 / replacements, untrained troops, military collapse |
 | [1948v08 / d5](frus1948v08/d5.md) | 1948-01-26 | 叶公超称中国军队有3,000辆卡车因缺零备件停驶 | 卡车, 汽车配件 / 3,000 trucks immobilized, spare parts |
 | [1948v08 / d7](frus1948v08/d7.md) | 1948-01-28 | 美方答复:没有剩余零备件可以提供 | 汽车配件, 取消合同 / spare parts, cancellation of contract |
+| [1948v08 / d152](frus1948v08/d152.md) | 1948-11-09 | 济南、辽沈战役国军损失估计:33个师、32.3万人,1.6亿发枪弹 | 装备损失, 榴弹炮, 美械师, 辽沈 / equipment losses, 75 mm howitzer, Tsinan, Mukden |
+| [1948v08 / d167](frus1948v08/d167.md) | 1948-11-26 | 凯南论对华政策;附件转述巴大维"没有一次因缺弹药而输掉战役",已向内阁宣读 | 巴大维, PPS 45, 继续承认, 战斗意志 / Barr, Kennan, lack of arms and ammunition |
 | [1948v08 / d585](frus1948v08/d585.md) | 1948-06-09 | 对华租借援助总账16.27亿美元与结算方案 | 租借总额, 道奇卡车, 战债 / lend-lease settlement, Dodge trucks, war accounts |
+| [1949v09 / d595](frus1949v09/d595.md) | 1949-03-15 | 国务院反对15亿美元援华法案,称国军没有因缺弹药而输掉战役 | 援华法案, 麦卡伦, 弹药, 艾奇逊 / S. 1063, McCarran, lack of ammunition |
 
 ## 二、八卷总目录(别人的成果,本仓库只加中文)
 

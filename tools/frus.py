@@ -154,6 +154,20 @@ def build(key):
 
 def nums(s):
     s = re.sub(r"(?<=\d),(?=\d{3})", "", s); return set(re.findall(r"\d+(?:\.\d+)?", s))
+MONTHS = "January February March April May June July August September October November December".split()
+def lastmonth(en, zh, date):
+    """“last February” 之类:月份早于行文月份是今年,否则是去年;译反就报"""
+    d = re.search(r"(\d{4})年(\d{1,2})月", date or ""); res = []
+    if not d: return res
+    now = int(d[2])
+    for m in re.finditer(r"\b[Ll]ast\s+(" + "|".join(MONTHS) + r")\b", en):
+        k = MONTHS.index(m[1]) + 1; ok, bad = ("今年", "去年") if k < now else ("去年", "今年")
+        if re.search(f"{bad}{k}月", zh) and not re.search(f"{ok}{k}月", zh): res.append(f"{m[0]} 应为{ok}{k}月,译文作{bad}")
+    for m in re.finditer(r"\b[Ll]ast\s+(spring|summer|fall|autumn|winter)\b", en):
+        s, k = {"spring": ("春", 5), "summer": ("夏", 8), "fall": ("秋", 11), "autumn": ("秋", 11), "winter": ("冬", 13)}[m[1]]
+        ok, bad = ("今年", "去年") if k < now else ("去年", "今年")
+        if re.search(f"{bad}{s}", zh) and not re.search(f"{ok}{s}", zh): res.append(f"{m[0]} 似应为{ok}{s}季,译文作{bad}")
+    return sorted(set(res))
 def check(key):
     r = render(key); en = r.text(); bad = []
     try: meta, zh, notes = draft(key)
@@ -176,6 +190,7 @@ def check(key):
     if miss: bad.append("译文缺数字(核对换算):" + " ".join(miss))
     for g in hits(en):
         if g["检查"] == "是" and not any(z in zh for z in [g["中文"]] + [x for x in g["简称"].split(";") if x]): bad.append(f"译名未用:{g['英文']} → {g['中文']}")
+    bad += lastmonth(re.sub(r"\s+", " ", en), zh, meta.get("日期"))
     c = len(re.findall(r"[\u4e00-\u9fff]", zh)); w = len(re.findall(r"[A-Za-z0-9][\w'’.,–-]*", en)); ratio = c / max(w, 1)
     if w > 80 and not 1.1 <= ratio <= 2.3: bad.append(f"字数比异常 {ratio:.2f}(可能漏译或增译)")
     ep = len([x for x in r.out if not x.startswith("|")]); zpn = len([x for x in re.split(r"\n\s*\n", main) if x.strip() and not x.strip().startswith("|")])

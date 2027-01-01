@@ -237,7 +237,7 @@ Strong,Robert C. Strong,师枢安,,外国人名,锁定,否,仅指人名时
 Drumright,,庄莱德,,外国人名,锁定,是,
 Rankin,,蓝钦,,外国人名,锁定,是,
 Cabot,,卡伯特,,外国人名,待核,是,
-Marshall S. Carter,Colonel Carter;Col. Carter,卡特上校,卡特,外国人名,待核,是,"国务卿特别助理,勿与马歇尔混"
+Marshall S. Carter,Colonel Carter;Col. Carter,卡特,,外国人名,待核,是,"国务卿特别助理;军衔按原文(1947年2月上校,7月准将);勿与马歇尔混"
 Clark,Lewis Clark,克拉克,,外国人名,待核,否,
 Smyth,Robert L. Smyth,施麦斯,,外国人名,待核,是,
 McConaughy,,马康卫,,外国人名,待核,是,
@@ -451,3 +451,17 @@ Department of State Bulletin,,国务院公报,,机构与用语,锁定,是,
 United States Relations With China,,美国与中国的关系,,机构与用语,锁定,是,即白皮书
 V–J Day,V-J Day;VJ Day,对日战争胜利日,对日胜利日,机构与用语,锁定,是,
 bandits,bandit,匪,,机构与用语,锁定,否,"原文若为引述照译,勿改""共军"""
+Generalissimo rifle,Generalissimo rifles;Chiang Kai-shek rifle,中正式步枪,中正式,机构与用语,锁定,否,"""Generalissimo""加引号指步枪或其弹药时译""中正式"",不译""委员长"""
+Philip Fugh,,傅泾波,傅,中国人名,锁定,是,司徒雷登的助手
+Walter Bedell Smith,Ambassador Smith,史密斯,,外国人名,锁定,否,驻苏联大使
+Bulk Sale Agreement,bulk sale agreement,整批出售协定,整批出售,机构与用语,锁定,是,指1946年8月30日剩余物资协定
+Surplus Property Agreement,,剩余物资协定,,机构与用语,锁定,是,
+airgram,Airgram,航邮电报,,机构与用语,锁定,是,
+Chief of the General Staff,Chief of Supreme Staff,参谋总长,,机构与用语,锁定,否,中方;美方 Chief of Staff 译参谋长
+Ground Forces Headquarters,ground forces headquarters;Army Ground Forces,陆军总司令部,,机构与用语,锁定,否,中方
+Youth Army,,青年军,,机构与用语,锁定,是,
+Kiangwan,,江湾,,地名,锁定,是,
+West China,,华西,,地名,锁定,是,
+Zone of Interior,zone of interior,美国本土,后方,机构与用语,锁定,否,"指美国时译""美国本土"";指中国战区以外时译""后方"""
+Services of Supply,S.O.S.,供应勤务部,,机构与用语,待核,否,
+Chinese Supply Mission,,中国物资供应代表团,,机构与用语,待核,否,

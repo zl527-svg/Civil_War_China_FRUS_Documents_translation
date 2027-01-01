@@ -2,8 +2,8 @@
 Chiang Kai-shek,Chiang K’ai-shek;Chiang Kai Shek,蒋介石,蒋,中国人名,锁定,是,
 Madame Chiang,,蒋介石夫人,蒋夫人;宋美龄,中国人名,锁定,是,
 Chiang Ching-kuo,Chiang Ching-Kuo,蒋经国,,中国人名,锁定,是,
-Chou En-lai,Chow En-lai,周恩来,周,中国人名,锁定,是,"单独出现的 Chou 多指周恩来,也可能是周至柔等,看上下文"
-Mao Tse-tung,Mao Tze-tung,毛泽东,毛,中国人名,锁定,是,
+Chou En-lai,Chow En-lai;Chou En Lai;Chou En-Lai,周恩来,周,中国人名,锁定,是,"单独出现的 Chou 多指周恩来,也可能是周至柔等,看上下文"
+Mao Tse-tung,Mao Tze-tung;Mao Tse Tung,毛泽东,毛,中国人名,锁定,是,
 Li Tsung-jen,Li Ts’ung-jen,李宗仁,李,中国人名,锁定,是,
 Chu Teh,,朱德,,中国人名,锁定,是,
 Wang Shih-chieh,,王世杰,王,中国人名,锁定,是,
@@ -13,32 +13,32 @@ Chang Chih-chung,Chang Chi-chung,张治中,张,中国人名,锁定,是,
 Ho Ying-chin,Ho Ying-ch’in,何应钦,何,中国人名,锁定,是,
 Chen Li-fu,,陈立夫,陈,中国人名,锁定,是,
 Chen Kuo-fu,,陈果夫,陈,中国人名,锁定,是,
-Yu Ta-wei,Yu Ta Wei,俞大维,俞,中国人名,锁定,是,
+Yu Ta-wei,Yu Ta Wei;Tu Ta Wei;Tu Ta-wei;Yu Tai-wei,俞大维,俞,中国人名,锁定,是,
 Li Chi-shen,Li Chi-sen,李济深,李,中国人名,锁定,是,
 Sun Yat-sen,,孙中山,孙,中国人名,锁定,是,
 Wong Wen-hao,,翁文灏,翁,中国人名,锁定,是,
 Yen Hsi-shan,,阎锡山,阎,中国人名,锁定,是,
 Sun Li-jen,,孙立人,孙,中国人名,锁定,是,
-Tung Pi-wu,,董必武,董,中国人名,锁定,是,
-Yeh Chien-ying,,叶剑英,叶,中国人名,锁定,是,
-Wang Ping-nan,,王炳南,王,中国人名,锁定,是,
+Tung Pi-wu,Tung Pi Wu;Tung Pi-Wu,董必武,董,中国人名,锁定,是,
+Yeh Chien-ying,Yeh Chieh-ying;Yen Chieh-ying;Yeh Chien-Ying,叶剑英,叶,中国人名,锁定,是,
+Wang Ping-nan,Wang Ping Nan;Wang Ping-Nan;Wang Pingnan,王炳南,王,中国人名,锁定,是,
 Lo Lung-chi,,罗隆基,罗,中国人名,锁定,是,
 Hsu Yung-chang,,徐永昌,徐,中国人名,锁定,是,
 Kan Chieh-hou,,甘介侯,甘,中国人名,锁定,是,
-Shao Li-tze,Shao Li-tse;Shao Li-tzu,邵力子,邵,中国人名,锁定,是,
-Wu Tieh-cheng,Wu Te-chen;Wu Teh-chen;Wu Tieh-chen,吴铁城,吴,中国人名,锁定,是,"吴国桢是 K. C. Wu,勿混"
+Shao Li-tze,Shao Li-tse;Shao Li-tzu;Shao Li Tze,邵力子,邵,中国人名,锁定,是,
+Wu Tieh-cheng,Wu Te-chen;Wu Teh-chen;Wu Tieh-chen;Wu Tieh Cheng,吴铁城,吴,中国人名,锁定,是,"吴国桢是 K. C. Wu,勿混"
 Chang Fa-kwei,Chang Fa-kuei,张发奎,张,中国人名,锁定,是,
 Tang En-po,,汤恩伯,汤,中国人名,锁定,是,
 Li Li-san,,李立三,李,中国人名,锁定,是,
 Wei Li-huang,,卫立煌,卫,中国人名,锁定,是,
 Tu Li-ming,Tu Yu-ming;Tu Li-min,杜聿明,杜,中国人名,锁定,是,FRUS 常误拼作 Tu Li-ming
-Cheng Kai-min,Cheng Chieh-min;Cheng Kai-ming,郑介民,郑,中国人名,锁定,是,
+Cheng Kai-min,Cheng Chieh-min;Cheng Kai-ming;Cheng Kai-Min,郑介民,郑,中国人名,锁定,是,
 Ma Pu-fang,,马步芳,马,中国人名,锁定,是,
 Liu Shao-chi,,刘少奇,刘,中国人名,锁定,是,
 Yu Han-mou,,余汉谋,余,中国人名,锁定,是,
 Hsiung Shih-hui,,熊式辉,熊,中国人名,锁定,是,
 Liu Po-cheng,,刘伯承,刘,中国人名,锁定,是,
-Hu Tsung-nan,,胡宗南,胡,中国人名,锁定,是,
+Hu Tsung-nan,Hu Chung-nan,胡宗南,胡,中国人名,锁定,是,
 Wu Chung-hsin,,吴忠信,吴,中国人名,锁定,是,
 Chu Shao-liang,,朱绍良,朱,中国人名,锁定,是,
 Chang Tung-sun,,张东荪,张,中国人名,锁定,是,
@@ -47,7 +47,7 @@ Chu Chia-hua,,朱家骅,朱,中国人名,锁定,是,
 Ku Chu-tung,,顾祝同,顾,中国人名,锁定,是,
 Wang Jo-fei,,王若飞,王,中国人名,锁定,是,
 Chang Kia-ngau,Chang Chia-ngau,张嘉璈,张,中国人名,锁定,是,
-Peng Hsueh-pei,,彭学沛,彭,中国人名,锁定,是,
+Peng Hsueh-pei,Peng Hsuehpei;Peng Hsüeh-pei,彭学沛,彭,中国人名,锁定,是,
 Chang Han-fu,,章汉夫,章,中国人名,锁定,是,
 Feng Yu-hsiang,,冯玉祥,冯,中国人名,锁定,是,
 Chang Hsueh-liang,,张学良,张,中国人名,锁定,是,
@@ -91,7 +91,7 @@ Tan Shao-hwa,Tan Shao-hua,谭绍华,谭,中国人名,锁定,是,
 Chen Chi-tang,,陈济棠,陈,中国人名,锁定,是,
 Cheng Tung-kuo,,郑洞国,郑,中国人名,锁定,是,
 Ma Hsu-lun,,马叙伦,马,中国人名,锁定,是,
-Li Wei-kuo,,李惟果,李,中国人名,锁定,是,
+Li Wei-kuo,Li Weikuo;Li Wei Kuo,李惟果,李,中国人名,锁定,是,
 Wang Ling-chi,,王陵基,王,中国人名,锁定,是,
 Kwei Yung-ching,Kuei Yung-ching,桂永清,桂,中国人名,锁定,是,
 Sun Lien-chung,,孙连仲,孙,中国人名,锁定,是,
@@ -123,7 +123,7 @@ Liang Shu-ming,,梁漱溟,梁,中国人名,锁定,是,
 Chang Hsi-jo,,张奚若,张,中国人名,锁定,是,
 Teng Hsi-hou,,邓锡侯,邓,中国人名,锁定,是,
 Lo Chia-lun,,罗家伦,罗,中国人名,锁定,是,
-Liao Cheng-chi,,廖承志,廖,中国人名,锁定,是,
+Liao Cheng-chi,Liao Cheng-chih,廖承志,廖,中国人名,锁定,是,
 Lo Jui-ching,,罗瑞卿,罗,中国人名,锁定,是,
 Chou Pao-chung,,周保中,周,中国人名,锁定,是,
 Li Kung-pu,,李公朴,李,中国人名,锁定,是,
@@ -143,7 +143,7 @@ Fu Ssu-nien,,傅斯年,傅,中国人名,锁定,是,
 Chien Ta-chun,,钱大钧,钱,中国人名,锁定,是,
 Teng Ying-chao,,邓颖超,邓,中国人名,锁定,是,
 Chang Yun-yi,,张云逸,张,中国人名,锁定,是,
-Chang Chun-mai,Carsun Chang,张君劢,张,中国人名,锁定,是,
+Chang Chun-mai,Carsun Chang;Carson Chang,张君劢,张,中国人名,锁定,是,
 Chu Shih-ming,,朱世明,朱,中国人名,锁定,是,
 Li Shih-tseng,,李石曾,李,中国人名,锁定,是,
 Chen Cheng,,陈诚,陈,中国人名,锁定,是,
@@ -310,8 +310,8 @@ Taiyuan,,太原,,地名,锁定,是,
 Tatung,,大同,,地名,锁定,是,
 Paotow,,包头,,地名,锁定,是,
 Kweisui,,归绥,,地名,锁定,是,今呼和浩特
-Huaiyin,,淮阴,,地名,锁定,是,
-Anping,An-ping,安平,,地名,锁定,是,
+Huaiyin,Hwaiyin,淮阴,,地名,锁定,是,
+Anping,An-ping;An Ping,安平,,地名,锁定,是,
 Kunming,,昆明,,地名,锁定,是,
 Chengtu,,成都,,地名,锁定,是,
 Kweilin,,桂林,,地名,锁定,是,
@@ -369,7 +369,7 @@ Central Executive Committee,CEC,中央执行委员会,中执会,机构与用语,
 CC clique,C. C. clique;CC Clique,CC系,,机构与用语,锁定,是,
 Political Science Group,Political Science Clique,政学系,,机构与用语,锁定,是,
 Executive Headquarters,,军事调处执行部,执行部;军调部,机构与用语,锁定,是,
-Committee of Three,Military Sub-Committee,三人小组,军事三人小组;军事小组,机构与用语,锁定,是,
+Committee of Three,Military Sub-Committee;Three-Man Committee;Three Man Committee,三人小组,军事三人小组;军事小组,机构与用语,锁定,是,
 Combined Service Forces,Combined Service Force,联合勤务总司令部,联勤总部;联勤,机构与用语,锁定,是,
 Ministry of National Defense,MND,国防部,,机构与用语,锁定,是,1946年6月以前为军政部 Ministry of War
 Ministry of War,,军政部,,机构与用语,锁定,是,
@@ -688,3 +688,117 @@ China Combat Command,,中国作战司令部,,机构与用语,待核,是,
 Central News Agency,Central News,中央社,,机构与用语,锁定,是,
 Mongolian People’s Republic,MPR,蒙古人民共和国,,机构与用语,锁定,是,
 Tass,TASS,塔斯社,,机构与用语,锁定,是,
+Steering Committee,PCC Steering Committee,综合小组,,机构与用语,锁定,是,政治协商会议综合小组
+Five Man Committee,Five Man Group;Five-Man Committee;Five-Man Group;Committee of Five,五人小组,,机构与用语,锁定,是,司徒雷登主持、商谈改组政府(国务委员会)的小组
+Three Commissioners,,三委员,,机构与用语,锁定,是,军事调处执行部国、共、美三方委员
+Draft Constitution,,宪法草案,宪草,机构与用语,锁定,是,
+Constitution,,宪法,宪草,机构与用语,锁定,否,
+Constitutional Draft Committee,Draft Constitution Committee,宪草审议委员会,,机构与用语,锁定,是,
+Presidium,,主席团,,机构与用语,锁定,是,
+Young China Party,,青年党,,机构与用语,锁定,是,
+cessation of hostilities,cessation of hostility,停止敌对行动,,机构与用语,锁定,否,不译“停战”
+cease-fire,cease fire;Cease Fire;Cease-fire;Cease-Fire,停火,,机构与用语,锁定,是,
+coalition government,,联合政府,,机构与用语,锁定,是,
+Army Reorganization Plan,army reorganization,整军方案,军队整编;整军,机构与用语,锁定,是,
+veto,,否决权,否决,机构与用语,锁定,是,
+North Kiangsu,Northern Kiangsu;north Kiangsu;northern Kiangsu,苏北,,地名,锁定,是,
+Yellow River,,黄河,,地名,锁定,是,
+Great Wall,,长城,,地名,锁定,是,
+Sungari,Sungari River,松花江,,地名,锁定,是,
+Kiaotsi,Kiaotsi Railway,胶济,,地名,锁定,是,胶济铁路
+Ning Hai Road,Ning Hal Road,宁海路,,地名,锁定,是,"南京宁海路5号,马歇尔寓所"
+Emancipation Daily,,解放日报,,机构与用语,锁定,是,
+Central Daily News,Central Daily,中央日报,,机构与用语,锁定,是,
+New China News Agency,New China News,新华社,,机构与用语,锁定,是,
+Field Team,field team,执行小组,小组,机构与用语,锁定,是,军调部
+C. P. Lee,Chen-pien Lee;C. P. Li,李振翩,,中国人名,锁定,是,"国防部血清疫苗机构负责人,少将"
+Peter Pee,Peter T. K. Pee;General Pee;Tsong-kan (Chung-kan) Pee,皮宗敢,,中国人名,锁定,是,蒋介石侍从副官
+John L. Soong,Captain Soong;Capt. Soong,宋上尉,,中国人名,待核,是,"美国陆军译员,中文名未知"
+Kuo Chi-chiao,Kuo Ch’i-ch’iao,郭寄峤,郭,中国人名,锁定,是,副参谋总长
+Lei Chen,,雷震,,中国人名,锁定,是,政协秘书长
+Li Huang,,李璜,,中国人名,锁定,是,青年党
+Tseng Chi,,曾琦,,中国人名,锁定,是,青年党
+Yu Chia-chu,,余家菊,,中国人名,锁定,是,青年党
+Chou Tsien-chung,,周谦冲,,中国人名,待核,是,教授
+Lo Chung-shu,,罗忠恕,,中国人名,待核,是,教授
+Wu Chi-yu,,吴其玉,,中国人名,待核,是,教授
+Wu Yi-fang,,吴贻芳,,中国人名,锁定,是,金陵女子文理学院院长
+Chen Chia-kang,,陈家康,,中国人名,锁定,是,中共发言人
+Huang Yi-feng,,黄逸峰,,中国人名,锁定,是,安平事件调查组中共首席代表
+Hu Han-min,,胡汉民,,中国人名,锁定,是,
+Pu Tao-ming,,卜道明,,中国人名,锁定,是,外交部西亚司司长
+Li Wei Han,Li Wei-han,李维汉,,中国人名,锁定,是,中共代表团秘书长
+Wen I-to,Wen Yi-to,闻一多,,中国人名,锁定,是,
+Li Kung-po,,李公朴,,中国人名,锁定,是,
+Ho Shao-chu,,何绍周,,中国人名,锁定,是,何应钦之侄
+Chang Chia-ao,Chang Chiangao;Chang Kia-ngau,张嘉璈,,中国人名,锁定,是,"张君劢之弟,东北经济委员会主任委员"
+Underwood,,安德伍德,,外国人名,待核,是,"马歇尔参谋,上校"
+Hutchin,,哈钦,,外国人名,待核,是,"马歇尔参谋,上校"
+Beal,John R. Beal,比尔,,外国人名,待核,是,中国政府的美籍新闻顾问
+Peffer,Nathaniel Peffer,裴斐,,外国人名,锁定,是,哥伦比亚大学教授
+Petersen,Howard C. Petersen,彼得森,,外国人名,待核,是,助理陆军部长
+Marshall Mission,,马歇尔使团,马歇尔使华,机构与用语,锁定,否,
+Team 25,Team No. 25;Sub-Team 25;25th Field Team;Field Team No. 25,第25小组,,机构与用语,锁定,是,调查安平事件的军调部小组
+Hsiang Ho,Hsiang-ho,香河,,地名,锁定,是,
+Stuart group,Stuart Committee;Stuart Group,司徒小组,,机构与用语,锁定,否,即五人小组
+China Service Command,,中国勤务司令部,,机构与用语,锁定,是,
+Chen Shih-chu,Ch'en Shih-chu,陈士榘,,中国人名,锁定,是,军调部中共方面
+Jukao,,如皋,,地名,锁定,是,
+Ho Kwei-chang,,霍揆彰,,中国人名,锁定,是,云南警备司令
+Percy Chen,,陈丕士,,中国人名,锁定,是,
+Eugene Chen,,陈友仁,,中国人名,锁定,是,
+Hsin Min Pao,,新民报,,机构与用语,锁定,是,
+Ho Ping Jih Pao,,和平日报,,机构与用语,锁定,是,
+Kuyeh,,古冶,,地名,锁定,是,
+Tehchow,,德州,,地名,锁定,是,山东
+political tutelage,,训政,,机构与用语,锁定,是,
+Fourteenth Military Sub-District,14th Military Sub-District,第十四军分区,,机构与用语,锁定,是,
+War Zone,11th War Zone,战区,,机构与用语,锁定,是,第11战区
+Mister Chang,Mr. Chang Wen-chin,章先生,章文晋,中国人名,锁定,否,随周恩来出席会谈的是秘书章文晋;其他场合的 Chang 看上下文
+Shihkiachwang,Shihchiachwang;Shihchiaohuang,石家庄,,地名,锁定,是,
+Tungpu,,同蒲,,地名,锁定,是,铁路
+Chengtai Railroad,Chengtai,正太,,地名,锁定,是,铁路
+Peiping-Suiyuan,Peiping–Suiyuan,平绥,,地名,锁定,是,铁路
+Kupeikow,Kupei–kow;Kupeikou,古北口,,地名,锁定,是,
+Chifeng,Chihfeng,赤峰,,地名,锁定,是,
+Hwaian,Huaian,淮安,,地名,锁定,是,
+Lini,Lin-i,临沂,,地名,锁定,是,
+Shanhaikuan,,山海关,,地名,锁定,是,
+Yenki,,延吉,,地名,锁定,是,
+Chiamussu,Kiamusze,佳木斯,,地名,锁定,是,
+Linfen,,临汾,,地名,锁定,是,
+Hsuan-huatien,,宣化店,,地名,锁定,是,
+Wang Chen,,王震,,中国人名,锁定,是,李先念副手
+Ginling College,,金陵女子文理学院,金陵女大,机构与用语,锁定,是,
+North China Daily News,,字林西报,,机构与用语,锁定,是,
+joint platform,Joint Platform;PCC platform,共同纲领,,机构与用语,待核,否,"指政协各党派的《和平建国纲领》,不是1949年《共同纲领》"
+Yellow River Commission,,黄河委员会,,机构与用语,待核,是,
+five conditions,,五项条件,,机构与用语,锁定,否,蒋介石提出;five demands 译“五项要求”
+Connors,W. Bradley Connors,康纳斯,,外国人名,待核,是,驻上海新闻事务官员
+Hsin-An,,兴安,,地名,待核,否,东北兴安省
+Tunghua,Tunghwa,通化,,地名,锁定,是,
+Tolun,Tolum,多伦,,地名,锁定,是,
+Chiaoho,,蛟河,,地名,锁定,是,
+Taolaichao,,陶赖昭,,地名,锁定,是,
+Paoting,,保定,,地名,锁定,是,
+Kaomi,,高密,,地名,锁定,是,
+Fushun,,抚顺,,地名,锁定,是,
+Penhsi,,本溪,,地名,锁定,是,
+Liaotung,Liaotung Peninsula,辽东,,地名,锁定,是,
+Hailar,,海拉尔,,地名,锁定,是,
+Anyang,,安阳,,地名,锁定,是,
+Tungtai,,东台,,地名,锁定,是,
+Taian,Tai-an,泰安,,地名,锁定,是,
+Yenan border region,Shensi-Kansu-Ninghsia Border Region,陕甘宁边区,,地名,锁定,否,
+Hsu Fu-lin,Hsu Fu-liu,徐傅霖,,中国人名,锁定,是,民社党
+Kiang Yung,,江庸,,中国人名,锁定,是,
+Henry R. Luce,,卢斯,,外国人名,锁定,是,《时代》总编辑
+SACO,Sino-American Cooperation Organization,中美合作所,,机构与用语,锁定,是,
+double fifth draft,May 5th Draft Constitution,五五宪草,,机构与用语,锁定,是,1936年5月5日宪法草案
+Program of Peaceful Reconstruction,Peaceful Reconstruction Program;Program of peaceful reconstruction,和平建国纲领,,机构与用语,锁定,是,
+Organic Law of the National Assembly,,国民大会组织法,,机构与用语,锁定,是,
+Agence France Presse,,法新社,,机构与用语,锁定,是,
+New First Army,new First Army,新编第一军,新编第1军;新1军,机构与用语,锁定,是,
+Serum Institute,,血清研究所,,机构与用语,待核,是,国防部
+informal group,Informal Group,非正式小组,,机构与用语,锁定,否,即司徒小组
+Third Party (party),,第三党,,机构与用语,锁定,否,与民盟并列时指具体政党;泛指国共以外各方译“第三方面”

@@ -190,7 +190,7 @@ Butterworth,Walton Butterworth,巴特沃思,,外国人名,锁定,是,本人中�
 Vincent,John Carter Vincent,范宣德,,外国人名,锁定,是,
 Sprouse,,石博思,,外国人名,锁定,是,
 Clubb,,柯乐博,,外国人名,锁定,是,
-Service,John S. Service,谢伟思,,外国人名,锁定,否,仅指人名时
+Service,John S. Service,谢伟思,,外国人名,锁定,否,"仅指 John S. Service;青岛副领事 Richard M. Service 是另一人,保留英文"
 Davies,,戴维斯,,外国人名,锁定,是,John P. Davies;勿与 Monnett B. Davis 混
 Gillem,,吉伦,,外国人名,锁定,是,
 Byroade,,白鲁德,,外国人名,锁定,是,
@@ -465,3 +465,25 @@ West China,,华西,,地名,锁定,是,
 Zone of Interior,zone of interior,美国本土,后方,机构与用语,锁定,否,"指美国时译""美国本土"";指中国战区以外时译""后方"""
 Services of Supply,S.O.S.,供应勤务部,,机构与用语,待核,否,
 Chinese Supply Mission,,中国物资供应代表团,,机构与用语,待核,否,
+War Assets Administration,WAA,战时资产管理署,,机构与用语,锁定,是,
+Secretary of the Army,,陆军部长,,机构与用语,锁定,是,1947年9月起;此前 Secretary of War 亦译陆军部长
+Secretary of War,SecWar,陆军部长,,机构与用语,锁定,是,
+Secretary of the Navy,SecNav,海军部长,,机构与用语,锁定,是,
+Secretary of Defense,,国防部长,,机构与用语,锁定,是,
+Committee of Two,,二人委员会,,机构与用语,锁定,是,国务、陆军两部长会议
+CinCFE,"CINCFE;Commander in Chief, Far East",远东美军总司令,,机构与用语,锁定,是,
+Tangku,,塘沽,,地名,锁定,是,
+Hsin Ho,HsinHo;Hsinho,新河,,地名,待核,是,塘沽附近弹药库
+Marianas,,马里亚纳,,地名,锁定,是,
+Spiker,,斯派克,,外国人名,待核,否,驻青岛总领事
+Pipeline Agreement,pipeline agreement;Pipeline,在途物资协定,在途,机构与用语,锁定,是,沿用 1948v08 d585
+India–Burma Theater,India-Burma Theater,印缅战区,,机构与用语,锁定,是,
+AFWesPac,,西太平洋陆军部队,,机构与用语,待核,是,
+SCAJAP,SCAJap,日本船舶管制局,,机构与用语,待核,是,
+SANACC,,国务院—陆军—海军—空军协调委员会,四部协调委员会,机构与用语,待核,是,SWNCC 的后身
+Surplus Property Act,,剩余物资法,,机构与用语,锁定,是,
+Council of Foreign Ministers,,外长会议,外交部长会议,机构与用语,锁定,是,
+Subic Bay,,苏比克湾,,地名,锁定,是,
+Hsu Shih-yu,,许世友,,中国人名,锁定,是,
+Chiaotung,,胶东,,地名,锁定,是,
+Littlejohn,,Littlejohn,,外国人名,待核,否,"战时资产管理署署长,暂保留英文"

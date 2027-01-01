@@ -26,6 +26,39 @@
 | [1948v08 / d585](frus1948v08/d585.md) | 1948-06-09 | 对华租借援助总账16.27亿美元与结算方案 | 租借总额, 道奇卡车, 战债 / lend-lease settlement, Dodge trucks, war accounts |
 | [1949v09 / d595](frus1949v09/d595.md) | 1949-03-15 | 国务院反对15亿美元援华法案,称国军没有因缺弹药而输掉战役 | 援华法案, 麦卡伦, 弹药, 艾奇逊 / S. 1063, McCarran, lack of ammunition |
 
+<!-- 初稿开始:由 tools/frus.py index 生成,勿手改 -->
+### AI 初稿(未经人工校对)
+
+引用前务必对照英文原文。校对后把文件里的"校对状态"改成"已校对",再运行 `python3 tools/frus.py index`。
+
+| 文件 | 日期 | 内容 | 关键词 / Keywords |
+| --- | --- | --- | --- |
+| [1945v07 / d809](frus1945v07/d809.md) | 1945年5月9日 | 宋子文要求美国立即交付承诺的2亿美元黄金,称停售黄金将是灾难性的,并警告若不兑现,中国财政将崩溃,随后必然是军事崩溃。 | 黄金, 通货膨胀, 法币, 财政崩溃, 军事崩溃, 五亿美元贷款 / gold sales, inflation, Soong, Morgenthau, financial collapse, military collapse |
+| [1946v10 / d304](frus1946v10/d304.md) | 1946年12月1日下午4时至7时 | 马歇尔警告军费约占预算九成,不等战事见分晓经济就会全面崩溃;蒋介石回答中国经济以农业为本,约两年内没有崩溃的危险,并称8到10个月可以消灭共军。 | 八到十个月, 速胜, 经济崩溃, 军费, 两年, 满洲, 国民大会 / eight to ten months, economic collapse, military budget 90%, exterminate, Chiang–Marshall |
+| [1946v10 / d353](frus1946v10/d353.md) | 1946年12月28日 | 马歇尔报告与蒋介石两小时的会谈:批评国军将领6月间"两个月肃清江苏、三个月迫使中共就范"的乐观估计落空;建议改组政府、联合少数党派组成自由派政党,并认为自己应当被召回。 | 两个月肃清江苏, 三个月, 军事将领, 速胜, 宪法, 自由派政党, 召回马歇尔, 军调部 / Kiangsu cleared in 2 months, within 3 months, optimistic estimates, liberal party, Marshall recall |
+| [1947v07 / d614](frus1947v07/d614.md) | 1947年2月3日上午10时至10时20分 | 何应钦由顾维钧陪同礼节性拜会新任国务卿马歇尔,临别时提出中国政府希望购买的70架教练机(初级20架、高级50架)尚未取得出口许可。 | 何应钦, 顾维钧, 礼节性拜会, 70架飞机, 教练机, 出口许可 / Ho Ying-chin, Wellington Koo, courtesy call, 70 planes, training planes, export permit |
+| [1947v07 / d615](frus1947v07/d615.md) | 1947年2月5日 | 范宣德报告:军火司已驳回50架AT-6教练机的出口许可证申请,初级教练机的申请则会照准;建议暂时维持对AT-6的处理,马歇尔批示同意。 | 教练机, AT-6, 出口许可证, 军火司, 军备管制政策委员会, 何应钦 / training planes, AT-6, export license, Munitions Division, Policy Committee on Arms Control, Ho Ying-chin |
+| [1947v07 / d616](frus1947v07/d616.md) | 无日期(据原注,推定写于1947年2月7日之前) | 石博思分析对华军事援助问题:认为国民政府目前军事补给状况不会太严重,美援只够让内战打下去而不够打完;主张继续禁运军火,改以经济援助鼓励改革。 | 军事援助, 禁运, 军火, 补给状况, 攻势, 内战, 改革, 经济援助, 反美情绪, 青岛海军训练 / military aid, embargo, munitions, supply position, offensive, civil war, reform, economic aid, anti-American feeling, Tsingtao naval training |
+| [1947v07 / d617](frus1947v07/d617.md) | 1947年2月7日 | 范宣德奉命全面检讨对华政策:战略不变、检讨战术;经济援助从宽考虑,军火和八又三分之一大队计划的军用装备继续扣住不交,159艘商船可全部或部分批准。 | 对华政策, 统一, 改革, 经济援助, 军火, 军事顾问团, 八又三分之一大队计划, 159艘商船, 进出口银行, 自由派 / China policy, unity, reform, economic assistance, arms and ammunition, Military Advisory Group, 8⅓ group program, 159 merchant ships, Export-Import Bank, liberals |
+| [1947v07 / d618](frus1947v07/d618.md) | 1947年2月7日 | 范宣德把对华政策检讨归纳为八点建议:鼓励统一、从宽掌握经济援助条件、不给会助长内战的军援、保留规模不大的军事顾问团、继续扣住军用型装备、批准转让159艘商船。 | 对华政策, 八点建议, 军事援助, 军事顾问团, 八又三分之一大队计划, 159艘商船, 国务卿最后决定权 / China policy, recommendations, military aid, Military Advisory Group, 8⅓ Air Group program, 159 mercantile ships, final decision |
+| [1947v07 / d619](frus1947v07/d619.md) | 1947年2月7日晚7时 | 中国要求法国政府出售1亿发7.92步枪弹;英国告诉法国,英国目前的政策是不向中国供应武器弹药,法方暗示大概会拒绝中国的要求。 | 7.92步枪弹, 1亿发, 法国, 英国外交部, 武器弹药, 禁运 / 7.92 rifle ammunition, one hundred million rounds, French Embassy, Foreign Office, arms and ammunition |
+| [1947v07 / d620](frus1947v07/d620.md) | 1947年2月12日 | Carter 为当天上午的三部长会议提出建议:只讨论军事顾问团整体问题和对美国安全的影响,不涉及陆海军各自的提案;159艘商船问题只谈其对中国经济的总体影响。 | 三部长会议, 军事顾问团, 陆军顾问团, 海军顾问团, 159艘船计划, 剩余物资, 福莱斯特, 帕特森 / Three-Secretary meeting, Military Advisory Group, 159 ship program, Surplus Property, Forrestal, Patterson |
+| [1947v07 / d621](frus1947v07/d621.md) | 1947年2月12日上午10时 | 三部长讨论对华政策:马歇尔说国民党最重要的文武领导人高估了自己解决共产党问题的能力,主张清除反动集团;福莱斯特警告撤回支持会使苏联影响上升,并提议派财经使团、请麦克阿瑟访华。 | 三部长会议, 高估能力, 反动集团, 自由派, 苏联影响, 道威斯计划, 财政经济使团, 麦克阿瑟访华, 布兰德福德, 通货膨胀 / SWNCC, overestimated their ability, reactionary clique, liberals, Dawes Plan, financial and economic mission, MacArthur visit, Blandford, inflation |
+| [1947v07 / d622](frus1947v07/d622.md) | 1947年2月19日 | 中国大使馆参事崔存璘要求对世界贸易公司订购3000万发.50口径机枪弹给予特别考虑;林沃尔特答以对华弹药出口许可证仍暂停签发,申请大概会被驳回。 | 出口许可证, 机枪弹, 3000万发, 世界贸易公司, 崔存璘, 弹药禁运 / export licenses, .50 calibre machine gun ammunition, thirty million rounds, Universal Trading Corporation, Tswen-ling Tsui |
+| [1947v07 / d623](frus1947v07/d623.md) | 1947年2月24日下午4时 | 比利时 Fabrique Nationale 的代表想从美国公司购买5000万发7.92步枪弹以供应中国订单的一半;马歇尔授权柯克酌情向比利时首相说明美国已不再向中国提供军火,英国、加拿大采取类似态度。 | 比利时, Fabrique Nationale, 7.92步枪弹, 5000万发, 军火, 英国, 加拿大 / Belgium, Fabrique Nationale, 7.92 rifle ammunition, 50 million rounds, munitions, Spaak |
+| [1947v07 / d624](frus1947v07/d624.md) | 1947年2月25日 | 范宣德转报陆军部对八又三分之一大队计划的粗略估计:总额1.41亿美元,已转让3000万美元,尚余1.11亿美元;建议指示国外清理专员立即就民用最终用途物品的出售开始谈判。 | 八又三分之一大队计划, 1.41亿美元, 租借, 剩余物资, 民用最终用途物品, 飞机零件, 国外清理专员 / 8⅓ Group Program, $141,000,000, Lend-Lease, surplus, civilian end-use items, spare parts, FLC |
+| [1947v07 / d625](frus1947v07/d625.md) | [1947年2月26日] | 帕特森就马歇尔2月11日备忘录中对华政策八点逐一提出意见,不认为美国应坦然接受国民政府军事崩溃;附件称陆军部无法按原计划履行对华军援各项计划,库存装备正在严重损坏和浪费。 | 对华政策, 八点, 军事崩溃, 中共, 军事援助, 八又三分之一大队计划, 库存装备损坏 / China policy, eight points, military collapse, military assistance, deterioration of stockpiles |
+| [1947v07 / d626](frus1947v07/d626.md) | 1947年2月27日 | 总统询问是否已到必须向国民政府提供弹药的时候;马歇尔解释其两难,认为局势正在迅速恶化、迟早必须行动,但眼下公开行动实际上会使国民党现有人事固定下来。 | 弹药, 内战, 反动派, 局势恶化, 国民党 / ammunition, civil war, reactionaries, deteriorating |
+| [1947v07 / d627](frus1947v07/d627.md) | 1947年2月27日 | 福莱斯特建议美国向中国派遣一个由财政、银行、工业生产、运输和农业方面实务人士组成的使团,以表明对华持续的关心和支持。 | 赴华使团, 实务人士, 美国工商界, 援助 / mission to China, practical knowledge, American business |
+| [1947v07 / d628](frus1947v07/d628.md) | 1947年3月4日 | 马歇尔逐条答复帕特森:不应假定中国的军事行动能消灭中国共产主义;暂不供应弹药在今后几个月内不致让共军获胜;担心有限的弹药援助会鼓励国民党将领继续打胜负难分的仗,并因经济原因导致国民政府瓦解。 | 经济原因, 国民政府瓦解, 弹药, 军事僵局, 反美情绪, 经济援助, 经济顾问团 / economic reasons, disintegration, munitions, stalemate, anti-American feeling |
+| [1947v07 / d629](frus1947v07/d629.md) | 1947年3月4日 | 马歇尔赞同福莱斯特派使团赴华的设想,但认为在能向中国提供大量贷款之前派团并不现实。 | 赴华使团, 大量贷款 / mission to China, substantial credits |
+| [1947v07 / d630](frus1947v07/d630.md) | 1947年3月4日晚9时 | 柯克报告就比利时厂商对华军火销售问题向 Spaak 交涉:Spaak 表示在没有具体国际协定的情况下很难阻止,并似乎希望美方不要施压。 | 比利时, 军火销售, 兵工厂, 国际协定 / Belgium, arms sale, Fabrique Nationale, international agreement |
+| [1947v07 / d631](frus1947v07/d631.md) | 1947年3月22日 | 帕特森通知:远东为中国空军八又三分之一大队计划储备的超量军用型物资已损坏到无法使用,陆军部将自3月28日起按超量物资规定处置,不移交中国政府。 | 八又三分之一大队, 库存损坏, 处置, 不移交中国政府 / 8⅓ Group Program, deterioration, disposal, not turned over to Chinese Government |
+| [1947v07 / d632](frus1947v07/d632.md) | 1947年3月25日下午5时 | 艾奇逊授权柯克非正式向 Spaak 说明美国对华军火出口政策:1946年8月起暂不批准出口许可证,9月下令暂停对中国政府的军事供应,英国和加拿大亦采取配合态度。 | 军火禁运, 出口许可证, 暂停军事供应, 英国, 加拿大 / arms embargo, export licenses, suspension of military supply |
+| [1947v07 / d633](frus1947v07/d633.md) | 1947年3月28日上午10时 | 柯克转述 Fabrique Nationale 消息来源:该公司仍在等中国政府开出军火装运的信用证,扣发原因不明。 | 比利时兵工厂, 信用证, 军火装运 / Fabrique Nationale, letter of credit, munitions shipment |
+| [1947v07 / d634](frus1947v07/d634.md) | 1947年3月28日 | 艾奇逊说明:先前信中所说可移交军事装备应首先供应希腊,并不意味着可以延误中国空军八又三分之一大队计划民用部分的完成。 | 八又三分之一大队, 民用部分, 希腊优先 / 8⅓ Group Program, civilian end-use, priority to Greece |
+<!-- 初稿结束 -->
+
 ## 二、八卷总目录(别人的成果,本仓库只加中文)
 
 下面是 1945—1949 年八个中国卷的**全部9,029篇**文件的中英对照目录,每篇都有日期和原文链接。

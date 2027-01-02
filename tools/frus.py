@@ -143,6 +143,7 @@ def build(key):
     o = [f"# FRUS {short}, Document {n} / 《美国对外关系文件集》{cn} 第{n}号文件", "",
          f"- **来源链接 / Source:** <https://history.state.gov/historicaldocuments/{vol}/{i}>", f"- **出处 / Series:** *{title}*"]
     if r.src: o.append(f"- **档案号 / File:** {r.src}")
+    if meta.get("标题"): o.insert(2, f"- **标题 / Title:** {meta['标题']}")
     for k, lab in (("类型", "文件类型 / Type"), ("发文", "发文 / From"), ("收文", "收文 / To"), ("日期", "日期 / Date")):
         if meta.get(k): o.append(f"- **{lab}:** {meta[k]}")
     o += [f"- **原文页码 / Pages:** FRUS {pages}", f"- **主题 / Summary:** {meta['主题']}", f"- **关键词 / Keywords:** {meta['关键词']}", "- **校对状态 / Status:** AI 初稿,未经人工校对", "",
@@ -210,11 +211,6 @@ def index():
             t = open(os.path.join(d, f)).read(); g = lambda k: (re.search(r"\*\*" + k + r":\*\* (.*)", t) or [0, ""])[1]
             m = re.search(r"校对状态 / Status:\*\* (.*)", t)
             done[v + "/" + f[:-3]] = ("已有译文" if not m else "AI初稿" if m[1].startswith("AI 初稿") else "已校对", g("日期 / Date"), g("主题 / Summary"), g("关键词 / Keywords"))
-    o = ["<!-- 初稿开始:由 tools/frus.py index 生成,勿手改 -->", "### AI 初稿(未经人工校对)", "", "引用前务必对照英文原文。校对后把文件里的\"校对状态\"改成\"已校对\",再运行 `python3 tools/frus.py index`。", "", "| 文件 | 日期 | 内容 | 关键词 / Keywords |", "| --- | --- | --- | --- |"]
-    o += [f"| [{k[4:].replace('/', ' / ')}]({k}.md) | {x[1].split(' / ')[0]} | {x[2]} | {x[3]} |" for k, x in done.items() if x[0] == "AI初稿"] + ["<!-- 初稿结束 -->"]
-    p = os.path.join(ROOT, "README.md"); t = open(p).read(); blk = "\n".join(o)
-    t = re.sub(r"<!-- 初稿开始.*?初稿结束 -->", lambda m: blk, t, flags=re.S) if "<!-- 初稿开始" in t else t.replace("\n## 二、八卷总目录", "\n" + blk + "\n\n## 二、八卷总目录", 1)
-    open(p, "w").write(t)
     for v in VOLS:
         p = os.path.join(ROOT, "catalog", v + ".md"); L = open(p).read().split("\n")
         for n, l in enumerate(L):
@@ -228,6 +224,7 @@ def index():
     with open(os.path.join(ROOT, "plan/progress.csv"), "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, R[0].keys()); w.writeheader(); w.writerows(R)
     from collections import Counter; print("进度:", dict(Counter(r["状态"] for r in R)))
+    sys.path.insert(0, os.path.join(ROOT, "tools")); import summaries; summaries.build()  # 导读文件夹和 README 里的章节表
 
 if __name__ == "__main__":
     a = sys.argv[1:]
